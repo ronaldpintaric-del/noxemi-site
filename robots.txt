@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://noxemi.com/sitemap.xml
+Host: https://noxemi.com

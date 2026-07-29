@@ -1,0 +1,17 @@
+{
+  "name": "Noxemi — privatni dnevnik snova",
+  "short_name": "Noxemi",
+  "description": "Privatni dnevnik snova i jasno označene reflektivne perspektive.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070812",
+  "theme_color": "#070812",
+  "lang": "hr",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
