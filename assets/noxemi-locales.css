@@ -1,0 +1,11 @@
+.noxemi-language { position: relative; z-index: 6; margin-left: auto; }
+.noxemi-language summary { list-style: none; display: inline-flex; min-height: 42px; align-items: center; gap: .48rem; padding: .55rem .72rem; border: 1px solid rgba(255,255,255,.17); border-radius: 999px; color: inherit; cursor: pointer; font: inherit; }
+.noxemi-language summary::-webkit-details-marker { display: none; }
+.noxemi-language summary::after { content: "⌄"; color: #b6b3d4; font-size: .95rem; }
+.noxemi-language[open] summary { border-color: rgba(184,155,255,.7); background: rgba(255,255,255,.06); }
+.noxemi-language-menu { position: absolute; right: 0; top: calc(100% + .55rem); width: min(19rem, calc(100vw - 2rem)); max-height: min(27rem, 70vh); overflow: auto; margin: 0; padding: .45rem; list-style: none; border: 1px solid rgba(255,255,255,.14); border-radius: 1rem; background: #111124; box-shadow: 0 1.4rem 4rem rgba(0,0,0,.42); }
+.noxemi-language-menu a { display: flex; align-items: baseline; gap: .65rem; padding: .68rem .72rem; border-radius: .68rem; color: #f5f3ff; text-decoration: none; }
+.noxemi-language-menu a:hover, .noxemi-language-menu a:focus-visible, .noxemi-language-menu a[aria-current="true"] { background: rgba(184,155,255,.18); outline: none; }
+.noxemi-language-code { min-width: 3.5rem; color: #bcb7dc; font-size: .82rem; font-weight: 700; letter-spacing: .06em; }
+.noxemi-language-floating { position: fixed; top: 1rem; right: 1rem; margin: 0; }
+@media (max-width: 720px) { .header-inner { flex-wrap: wrap; } .noxemi-language { order: 3; width: 100%; margin: .15rem 0 0; } .noxemi-language summary { width: 100%; justify-content: space-between; } .noxemi-language-menu { left: 0; right: auto; width: 100%; } }

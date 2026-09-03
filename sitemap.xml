@@ -1,57 +1,124 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://noxemi.com</loc>
-<lastmod>2026-07-27</lastmod>
-<changefreq>weekly</changefreq>
-<priority>1</priority>
-</url>
-<url>
-<loc>https://noxemi.com/privacy</loc>
-<lastmod>2026-07-27</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.5</priority>
-</url>
-<url>
-<loc>https://noxemi.com/terms</loc>
-<lastmod>2026-07-27</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.5</priority>
-</url>
-<url>
-<loc>https://noxemi.com/cookies</loc>
-<lastmod>2026-07-27</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.5</priority>
-</url>
-<url>
-<loc>https://noxemi.com/ai-transparency</loc>
-<lastmod>2026-07-27</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.5</priority>
-</url>
-<url>
-<loc>https://noxemi.com/security</loc>
-<lastmod>2026-07-27</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.5</priority>
-</url>
-<url>
-<loc>https://noxemi.com/support</loc>
-<lastmod>2026-07-27</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.5</priority>
-</url>
-<url>
-<loc>https://noxemi.com/accessibility</loc>
-<lastmod>2026-07-27</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.5</priority>
-</url>
-<url>
-<loc>https://noxemi.com/delete-account</loc>
-<lastmod>2026-07-27</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.5</priority>
-</url>
+  <url><loc>https://noxemi.com/en/</loc></url>
+  <url><loc>https://noxemi.com/</loc></url>
+  <url><loc>https://noxemi.com/es/</loc></url>
+  <url><loc>https://noxemi.com/de/</loc></url>
+  <url><loc>https://noxemi.com/fr/</loc></url>
+  <url><loc>https://noxemi.com/bs/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/</loc></url>
+  <url><loc>https://noxemi.com/sl/</loc></url>
+  <url><loc>https://noxemi.com/it/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/</loc></url>
+  <url><loc>https://noxemi.com/pl/</loc></url>
+  <url><loc>https://noxemi.com/en/privacy/</loc></url>
+  <url><loc>https://noxemi.com/privacy/</loc></url>
+  <url><loc>https://noxemi.com/es/privacy/</loc></url>
+  <url><loc>https://noxemi.com/de/privacy/</loc></url>
+  <url><loc>https://noxemi.com/fr/privacy/</loc></url>
+  <url><loc>https://noxemi.com/bs/privacy/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/privacy/</loc></url>
+  <url><loc>https://noxemi.com/sl/privacy/</loc></url>
+  <url><loc>https://noxemi.com/it/privacy/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/privacy/</loc></url>
+  <url><loc>https://noxemi.com/pl/privacy/</loc></url>
+  <url><loc>https://noxemi.com/en/cookies/</loc></url>
+  <url><loc>https://noxemi.com/cookies/</loc></url>
+  <url><loc>https://noxemi.com/es/cookies/</loc></url>
+  <url><loc>https://noxemi.com/de/cookies/</loc></url>
+  <url><loc>https://noxemi.com/fr/cookies/</loc></url>
+  <url><loc>https://noxemi.com/bs/cookies/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/cookies/</loc></url>
+  <url><loc>https://noxemi.com/sl/cookies/</loc></url>
+  <url><loc>https://noxemi.com/it/cookies/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/cookies/</loc></url>
+  <url><loc>https://noxemi.com/pl/cookies/</loc></url>
+  <url><loc>https://noxemi.com/en/terms/</loc></url>
+  <url><loc>https://noxemi.com/terms/</loc></url>
+  <url><loc>https://noxemi.com/es/terms/</loc></url>
+  <url><loc>https://noxemi.com/de/terms/</loc></url>
+  <url><loc>https://noxemi.com/fr/terms/</loc></url>
+  <url><loc>https://noxemi.com/bs/terms/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/terms/</loc></url>
+  <url><loc>https://noxemi.com/sl/terms/</loc></url>
+  <url><loc>https://noxemi.com/it/terms/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/terms/</loc></url>
+  <url><loc>https://noxemi.com/pl/terms/</loc></url>
+  <url><loc>https://noxemi.com/en/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/es/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/de/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/fr/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/bs/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/sl/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/it/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/pl/delete-account/</loc></url>
+  <url><loc>https://noxemi.com/en/security/</loc></url>
+  <url><loc>https://noxemi.com/security/</loc></url>
+  <url><loc>https://noxemi.com/es/security/</loc></url>
+  <url><loc>https://noxemi.com/de/security/</loc></url>
+  <url><loc>https://noxemi.com/fr/security/</loc></url>
+  <url><loc>https://noxemi.com/bs/security/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/security/</loc></url>
+  <url><loc>https://noxemi.com/sl/security/</loc></url>
+  <url><loc>https://noxemi.com/it/security/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/security/</loc></url>
+  <url><loc>https://noxemi.com/pl/security/</loc></url>
+  <url><loc>https://noxemi.com/en/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/es/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/de/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/fr/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/bs/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/sl/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/it/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/pl/accessibility/</loc></url>
+  <url><loc>https://noxemi.com/en/support/</loc></url>
+  <url><loc>https://noxemi.com/support/</loc></url>
+  <url><loc>https://noxemi.com/es/support/</loc></url>
+  <url><loc>https://noxemi.com/de/support/</loc></url>
+  <url><loc>https://noxemi.com/fr/support/</loc></url>
+  <url><loc>https://noxemi.com/bs/support/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/support/</loc></url>
+  <url><loc>https://noxemi.com/sl/support/</loc></url>
+  <url><loc>https://noxemi.com/it/support/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/support/</loc></url>
+  <url><loc>https://noxemi.com/pl/support/</loc></url>
+  <url><loc>https://noxemi.com/en/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/es/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/de/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/fr/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/bs/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/sl/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/it/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/pl/ai-transparency/</loc></url>
+  <url><loc>https://noxemi.com/en/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/es/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/de/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/fr/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/bs/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/sl/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/it/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/pl/account/reset-password/</loc></url>
+  <url><loc>https://noxemi.com/en/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/es/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/de/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/fr/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/bs/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/sr-Latn/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/sl/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/it/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/pt-BR/account/verify-email/</loc></url>
+  <url><loc>https://noxemi.com/pl/account/verify-email/</loc></url>
 </urlset>
